@@ -13,6 +13,6 @@ Wanted to see what was stored on the EEPROM, rather than dumping the entire thin
 
 I created a [capture](capture.sr) using pulse view and a Saleae logic clone
 
-![Logic Analyzer and EEPROM decoded](capture.PNG)
+![Logic Analyzer and EEPROM decoded](Capture.PNG)
 
 The data was then hand transcribed to a hexeditor and [saved](eeprom_dump.bin) because I don't know how to get pulseview to actually output bytes of decoded I2C.
